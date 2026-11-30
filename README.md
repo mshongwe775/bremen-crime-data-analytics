@@ -11,7 +11,7 @@ Read [project findings](PROJECT_RESULTS.md), [the results guide](RESULTS_GUIDE.m
 | Notebook | Original owner | Analysis |
 |---|---|---|
 | [01](team_notebooks/01_data_and_districts.ipynb) | Meriam El Askri | Frozen data, geographic cleaning and district patterns |
-| [02](team_notebooks/02_title_topic_modeling.ipynb) | Owner not recorded | Title TF-IDF and NMF |
+| [02](team_notebooks/02_title_topic_modeling.ipynb) | Zanele Omphile Ngwenya | Title TF-IDF and NMF |
 | [03](team_notebooks/03_description_topic_modeling.ipynb) | Zizipo Samanthur Ntshatsha | Description TF-IDF and NMF |
 | [04](team_notebooks/04_embedding_topic_modeling.ipynb) | Aya Abdine | Title and description embedding models |
 | [05](team_notebooks/05_time_and_anomalies.ipynb) | Ghofran Mahmoud (Ghod) | Trends, seasonality and unusual increases |
